@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Warranty Policy PDF",
+    "source": "policy_pdf",
+    "document_type": "Warranty Policy",
+    "text": "EV Charger warranty coverage includes manufacturing defects during normal usage. The warranty duration is 24 months from purchase date. Exclusions include physical damage, misuse, unauthorized repair, and installation damage."
+  },
+  {
+    "title": "Installation Guide PDF",
+    "source": "guide_pdf",
+    "document_type": "Installation Guide",
+    "text": "EV Charger setup instructions require certified installation, proper earthing, voltage checks, and circuit protection. Troubleshooting steps include checking the power supply, indicator lights, earthing, and charger temperature."
+  },
+  {
+    "title": "Refund Policy PDF",
+    "source": "policy_pdf",
+    "document_type": "Refund Policy",
+    "text": "Refund eligibility requires a valid order and a request within the allowed policy window. Refund approval depends on order details, product condition, and company refund rules. Defective products may require verification before approval."
+  }
+]
